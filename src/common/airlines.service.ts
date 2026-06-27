@@ -19,9 +19,9 @@ export class AirlinesService implements OnModuleInit {
         this.airlinesMap.set(item.code.toUpperCase(), item.name);
       });
       
-      this.logger.log(`AirlinesService inicializado con ${this.airlinesMap.size} aerolíneas.`);
+      this.logger.log(`AirlinesService has initialized with ${this.airlinesMap.size} airlines.`);
     } catch (error) {
-      this.logger.error('No se pudo cargar la lista de aerolíneas', error);
+      this.logger.error('Is not posible to load the airlines list', error);
     }
   }
 

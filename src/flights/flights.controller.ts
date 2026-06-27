@@ -1,5 +1,6 @@
-import { Controller, Get, Inject, Injectable, Query } from '@nestjs/common';
+import { Controller, Get, Query } from '@nestjs/common';
 import { FlightsService } from './flights.service';
+import { SearchFlightDto } from './dto/search-flight.dto';
 
 @Controller('flights')
 export class FlightsController {
@@ -7,7 +8,7 @@ export class FlightsController {
 
     @Get() 
 
-    async search(@Query() query: { origin: string; destination: string; date?: string }): Promise<any> 
+    async search(@Query() query: SearchFlightDto): Promise<any> 
       {
         return await this.flightsService.searchAll(query.origin, query.destination, query.date);
       }
