@@ -1,9 +1,9 @@
-version: '3.8'
 services:
-  api:
+  api-flights:
     build: .
+    container_name: api-flights-connector
     ports:
       - "3000:3000"
     environment:
-      - NODE_ENV=production
-    restart: always
+      NODE_ENV: production
+    restart: unless-stopped

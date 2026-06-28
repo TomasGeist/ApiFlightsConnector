@@ -120,7 +120,10 @@ Unknown Airline
 
 ## Como correr el proyecto
 
+docker compose up --build
 
+- localhost:3000/docs
+- localhost:3000/flights
 
 
 ## Endpoints
